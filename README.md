@@ -32,42 +32,42 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by Narodowy Bank Polski — 32 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-29 by Narodowy Bank Polski — 32 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | PLN | middle | 2.6903 |
-| BRL | PLN | middle | 0.7335 |
-| CAD | PLN | middle | 2.8851 |
-| CHF | PLN | middle | 4.7907 |
-| CLP | PLN | middle | 0.004083 |
-| CNY | PLN | middle | 0.6199 |
-| CZK | PLN | middle | 0.1808 |
-| DKK | PLN | middle | 0.5922 |
-| EUR | PLN | middle | 4.4261 |
-| GBP | PLN | middle | 5.2884 |
-| HKD | PLN | middle | 0.5285 |
-| HUF | PLN | middle | 0.012104 |
-| IDR | PLN | middle | 0.00022469 |
-| ILS | PLN | middle | 1.2432 |
-| INR | PLN | middle | 0.044314 |
-| ISK | PLN | middle | 0.032641 |
-| JPY | PLN | middle | 0.025435 |
-| KRW | PLN | middle | 0.00309 |
-| MXN | PLN | middle | 0.2081 |
-| MYR | PLN | middle | 0.9938 |
-| NOK | PLN | middle | 0.4162 |
-| NZD | PLN | middle | 2.226 |
-| PHP | PLN | middle | 0.0644 |
-| RON | PLN | middle | 0.8274 |
-| SEK | PLN | middle | 0.3939 |
-| SGD | PLN | middle | 3.1837 |
-| THB | PLN | middle | 0.1216 |
-| TRY | PLN | middle | 0.0802 |
+| AUD | PLN | middle | 2.7103 |
+| BRL | PLN | middle | 0.7315 |
+| CAD | PLN | middle | 2.8937 |
+| CHF | PLN | middle | 4.8033 |
+| CLP | PLN | middle | 0.004085 |
+| CNY | PLN | middle | 0.6226 |
+| CZK | PLN | middle | 0.1807 |
+| DKK | PLN | middle | 0.5928 |
+| EUR | PLN | middle | 4.4313 |
+| GBP | PLN | middle | 5.3117 |
+| HKD | PLN | middle | 0.53 |
+| HUF | PLN | middle | 0.012123 |
+| IDR | PLN | middle | 0.00022508 |
+| ILS | PLN | middle | 1.251 |
+| INR | PLN | middle | 0.044389 |
+| ISK | PLN | middle | 0.032679 |
+| JPY | PLN | middle | 0.025516 |
+| KRW | PLN | middle | 0.003123 |
+| MXN | PLN | middle | 0.2091 |
+| MYR | PLN | middle | 0.9989 |
+| NOK | PLN | middle | 0.419 |
+| NZD | PLN | middle | 2.2354 |
+| PHP | PLN | middle | 0.0646 |
+| RON | PLN | middle | 0.8284 |
+| SEK | PLN | middle | 0.3953 |
+| SGD | PLN | middle | 3.1966 |
+| THB | PLN | middle | 0.1224 |
+| TRY | PLN | middle | 0.0803 |
 | UAH | PLN | middle | 0.0921 |
-| USD | PLN | middle | 4.1433 |
-| XDR | PLN | middle | 5.4987 |
-| ZAR | PLN | middle | 0.2321 |
+| USD | PLN | middle | 4.1538 |
+| XDR | PLN | middle | 5.5105 |
+| ZAR | PLN | middle | 0.2327 |
 
 </details>
 
